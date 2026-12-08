@@ -1,4 +1,4 @@
-# Kenpuchou + Oboro Kitan (Expansion) (PlayStation) English translation v1.0
+# Tokyo Majin Gakuen Kenpuchou + Oboro Kitan (Expansion) (PlayStation) English translation v1.0
 
 An unofficial fan translation patch for **Tokyo Majin Gakuen Kenpuchou** (東京魔人學園剣風帖) and its
 expansion, **Tokyo Majin Gakuen Gaiden: Oboro Kitan** (東京魔人學園朧綺譚).
