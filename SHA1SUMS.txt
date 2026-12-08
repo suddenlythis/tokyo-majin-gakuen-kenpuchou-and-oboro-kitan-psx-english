@@ -1,0 +1,21 @@
+Kenpuchou + Oboro Kitan (Expansion) (PlayStation) - English translation v1.0 - SHA-1 checksums
+
+The release download
+be5aa5040c4fcf842c15d4c3c95fb4d277381aca  Kenpuchou-Oboro-EN-v1.0.zip
+
+Files inside the zip
+f75ecd5ee83bca7ba82382a3f0627ee3aca00be0  Kenpuchou-EN-v1.0-Disc1.xdelta
+e420cfda3d7439a945fa2ff4c3867eca6fe21736  Tokyo Majin Gakuen Kenpuchou (English) (Disc 1).cue
+e032a69957e55f14650c21deb14609a71ef05a58  Kenpuchou-EN-v1.0-Disc2.xdelta
+7b2b638db1a5a33463cf78a7cce381a60311d867  Tokyo Majin Gakuen Kenpuchou (English) (Disc 2).cue
+cfb218b0dfe2d7c5beafbb84eebd2d03563ad578  OboroKitan-EN-v1.0.xdelta
+b25b113f66f8e036ab6702eca56a9735e7e8dd45  Tokyo Majin Gakuen Oboro Kitan (English).cue
+1fdd5a8cdb72d67240f2c032fb1918c8ab869010  Tokyo Majin Gakuen Kenpuchou (English).m3u
+
+Your disc images
+d070def2df83851bcd6ba9b906e631eb7fb679a4  Kenpuchou disc 1 before patching  (664,228,320 bytes)
+1e93119f4e7f9b9f8a7b22a5c8fb47afba6d15dc  Kenpuchou disc 1 after patching with Kenpuchou-EN-v1.0-Disc1.xdelta  (731,664,864 bytes)
+b52c7a92c156e0561f2762c4680ab7a090facc82  Kenpuchou disc 2 before patching  (722,183,952 bytes)
+e225b8d05aaecca257dba262185fd5e7491181b1  Kenpuchou disc 2 after patching with Kenpuchou-EN-v1.0-Disc2.xdelta  (757,249,920 bytes)
+7573423e91e91bcc39e2d5a9b1f79433a9f0651c  Oboro Kitan before patching  (746,381,328 bytes)
+4d0a238ec059a4c1485f7f8c7199fc2863952fc5  Oboro Kitan after patching with OboroKitan-EN-v1.0.xdelta  (844,353,888 bytes)
