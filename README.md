@@ -1,10 +1,10 @@
 # Tokyo Majin Gakuen Kenpuchou (+ Oboro Kitan Expansion) (PlayStation) English translation v1.0
 
 An unofficial fan translation patch for **Tokyo Majin Gakuen Kenpuchou** (東京魔人學園剣風帖) and its
-expansion, **Tokyo Majin Gakuen Gaiden: Oboro Kitan** (東京魔人學園朧綺譚).
+expansion, **Tokyo Majin Gakuen Oboro Kitan** (東京魔人學園朧綺譚).
 It contains only the changes to the games' disc images, not the games: you need your own disc
 images of **Tokyo Majin Gakuen Kenpuchou (Japan)** (SLPS-01432 and SLPS-01433, two discs) and
-**Tokyo Majin Gakuen Gaiden: Oboro Kitan (Japan)** (SLPS-02015, one disc), the Redump versions of
+**Tokyo Majin Gakuen Oboro Kitan (Japan)** (SLPS-02015, one disc), the Redump versions of
 both games.
 
 Tokyo Majin Gakuen Kenpuchou is an occult school adventure with tactical battles. It is the very
@@ -89,7 +89,7 @@ Details are in [What is in English](#what-is-in-english),
 | Platform | PlayStation, two discs (the Disc of Yang and the Disc of Yin) |
 | Product codes | SLPS-01432, SLPS-01433 |
 
-**Tokyo Majin Gakuen Gaiden: Oboro Kitan**
+**Tokyo Majin Gakuen Oboro Kitan**
 
 | | |
 |---|---|
